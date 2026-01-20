@@ -1,0 +1,4 @@
+cat-cycle-app/
+├─ index.html
+├─ cat-icon.png   (optional, CAT logo icon for Home Screen)
+├─ vercel.json   (optional, for redirects or API)
